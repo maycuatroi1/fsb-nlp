@@ -1,0 +1,6 @@
+# For sklearn_nlp_example.py (Python 3.14 compatible)
+scikit-learn>=1.0.0
+nltk>=3.8.0
+
+# For gensim_nlp_example.py (requires Python 3.12 or lower)
+# gensim>=4.0.0
